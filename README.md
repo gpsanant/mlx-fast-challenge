@@ -1,4 +1,4 @@
-# quantizationfail
+# mlx.fast
 
 A benchmark arena for memory-bandwidth-optimal LLM inference. Run Gemma 4 26B MoE without materializing the full expert weights.
 
